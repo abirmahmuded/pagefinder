@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# NOTE: for the full book (100+ MB) keep the PDF out of git history and add it
+# at build time or via Git LFS. The Chapter 1 test PDF committed right now is
+# only ~8 MB, so it's fine as-is for this test build. Re-enable this exclusion
+# once you swap in the full multi-chapter book:
+# /app/src/main/assets/book/*.pdf
